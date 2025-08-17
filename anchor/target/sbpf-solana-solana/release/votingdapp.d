@@ -1,0 +1,1 @@
+/Users/himanshukandari/Documents/solana-proj/voting-dapp/anchor/target/sbpf-solana-solana/release/votingdapp.so: /Users/himanshukandari/Documents/solana-proj/voting-dapp/anchor/programs/votingdapp/src/lib.rs
