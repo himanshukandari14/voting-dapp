@@ -4,7 +4,7 @@ use core::str;
 
 use anchor_lang::prelude::*;
 
-declare_id!("JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H");
+declare_id!("EQbaS98avZD2c1GUfiMKaYU8CGrJ9eL7DB5HAzc2TmcM");
 
 #[program]
 pub mod votingdapp {

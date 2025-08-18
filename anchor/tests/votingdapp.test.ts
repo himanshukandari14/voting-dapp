@@ -6,23 +6,24 @@ import { PublicKey } from '@solana/web3.js';
 import { startAnchor } from "solana-bankrun";
 import { BankrunProvider } from "anchor-bankrun";
 
-const votingAddress = new PublicKey("JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H");
+const votingAddress = new PublicKey("EQbaS98avZD2c1GUfiMKaYU8CGrJ9eL7DB5HAzc2TmcM");
 
 describe('Create a system account',() => {
 
   let context;
   let provider;
-  let votingProgram;
   let pollAddress;
+  anchor.setProvider(anchor.AnchorProvider.env())
+  const votingProgram = anchor.workspace.Votingdapp as Program<Votingdapp>;
 
   beforeAll(async()=>{
-    context = await startAnchor("", [{ name: "votingdapp", programId: votingAddress }], []);
-    provider = new BankrunProvider(context);
+    // context = await startAnchor("", [{ name: "votingdapp", programId: votingAddress }], []);
+    // provider = new BankrunProvider(context);
 
-    votingProgram = new Program<Votingdapp>(
-      IDL as Votingdapp,
-      provider
-    );
+    // votingProgram = new Program<Votingdapp>(
+    //   IDL as Votingdapp,
+    //   provider
+    // );
 
     // Initialize poll once for all tests
     await votingProgram.methods.initializePoll(

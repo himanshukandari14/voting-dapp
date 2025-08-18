@@ -5,7 +5,7 @@
  * IDL can be found at `target/idl/votingdapp.json`.
  */
 export type Votingdapp = {
-  "address": "JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H",
+  "address": "EQbaS98avZD2c1GUfiMKaYU8CGrJ9eL7DB5HAzc2TmcM",
   "metadata": {
     "name": "votingdapp",
     "version": "0.1.0",
